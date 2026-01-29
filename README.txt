@@ -61,4 +61,10 @@ O site está hospedado utilizando o **GitHub Pages**, permitindo o acesso online
 
 ## Autor
 
+
 Projeto desenvolvido por aluno do Curso Técnico em Informática como atividade avaliativa.
+
+## Integrantes
+20231064010006 Pedro Otavio
+20231064010029 Pedro Henrique
+20231064010030 Rafael Ferreira
